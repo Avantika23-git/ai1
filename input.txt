@@ -1,0 +1,3 @@
+hello this is my first ai project
+i want to learn neural networks
+this is a small test text
